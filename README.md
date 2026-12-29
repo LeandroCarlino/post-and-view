@@ -2,7 +2,7 @@
 
 Blog de ejemplo sobre la API pública de [JSONPlaceholder](https://jsonplaceholder.typicode.com): listado con búsqueda y paginación, detalle con comentarios, perfil local y formulario validado.
 
-**Demo:** https://leandrocarlino.github.io/postAndView/
+**Demo:** https://leandrocarlino.github.io/post-and-view/
 
 Reescrito en **Angular 22** con standalone components y signals, sin Angular Material ni Bootstrap.
 
