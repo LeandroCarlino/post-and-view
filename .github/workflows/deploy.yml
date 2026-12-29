@@ -27,6 +27,8 @@ jobs:
 
       - run: npm ci
 
+      - run: npm test -- --watch=false
+
       - run: npx ng build --base-href /post-and-view/
 
       - name: Fallback de rutas para una SPA
