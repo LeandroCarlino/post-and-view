@@ -27,7 +27,7 @@ jobs:
 
       - run: npm ci
 
-      - run: npx ng build --base-href /postAndView/
+      - run: npx ng build --base-href /post-and-view/
 
       - name: Fallback de rutas para una SPA
         run: cp dist/post-view/browser/index.html dist/post-view/browser/404.html
